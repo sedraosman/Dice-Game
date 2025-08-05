@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Roll</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <style>
+        body{
+            background-color: antiquewhite;
+        }
+       .cc{
+        background-color: #fff;
+        width: 50%;
+        height: 300px;
+        margin-top: 50px;
+        border-radius: 20px;
+        text-align: center;
+       }
+       .pp{
+        font-size: 5rem;
+       }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+        <div class="col-sm-4">
+
+        </div>
+        <div class="col-sm-4 cc">
+              <h1>Dice Game</h1>
+               <div class="container">
+        <div class="row">
+            <div class="col-sm-6">
+                <p class="pp">🎲</p> 
+            </div>
+            <div class="col-sm-6">
+                <p id="par1" class="pp"></p>
+            </div>
+             </div> </div>
+    <p>click the buuton</p>
+    
+    <button onclick="rol()">Roll Dice</button>
+
+        </div>
+        <div class="col-sm-4">
+        
+        </div>
+ </div>
+    </div>
+   
+
+<script>
+   
+    function rol(){
+ var element = document.querySelector("#par1");
+    element.innerHTML = Math.floor(Math.random()*7);
+
+
+
+    }
+
+</script>
+</body>
+</html>
